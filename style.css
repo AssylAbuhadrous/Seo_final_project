@@ -22,3 +22,13 @@ button{background:#963F35;color:white;border:0;padding:12px 28px;border-radius:9
 .skip-link{position:absolute;right:-9999px;top:0;background:#593D30;color:#fff;padding:10px 18px;border-radius:0 0 14px 14px;z-index:10}
 .skip-link:focus{right:16px}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #963F35;outline-offset:3px}
+.hero{text-align:center;padding:64px 16px 40px}
+.hero h1{font-size:3.2rem;color:#593D30}
+.hero p{max-width:720px;margin:20px auto;font-size:1.2rem}
+.btn{display:inline-block;background:#963F35;color:#fff;padding:14px 34px;border-radius:999px;text-decoration:none;font-weight:700;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;margin:36px 0}
+.grid .card{padding:0;overflow:hidden;background:transparent;border:0}
+.grid img{margin:0 0 14px;height:200px;width:100%;object-fit:cover}
+.closing{background:#efe4d3;border-radius:28px;padding:48px 28px;text-align:center;margin-top:64px}
+.brand{font-weight:700;color:#593D30;font-size:1.3rem}
+.tagline{color:#71805B;font-size:.95rem}
