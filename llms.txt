@@ -1,0 +1,9 @@
+# خيوط الهوية
+
+موقع تعليمي عن التصميم الفلسطيني المعاصر ورموز الهوية الفلسطينية.
+
+## الصفحات المهمة
+- الرئيسية: https://AssylAbuhadrous.github.io/Seo_final_project/index.html
+- الرموز: https://AssylAbuhadrous.github.io/Seo_final_project/symbols.html
+- الأسئلة الشائعة: https://AssylAbuhadrous.github.io/Seo_final_project/faq.html
+- التوثيق: https://AssylAbuhadrous.github.io/Seo_final_project/documentation.html

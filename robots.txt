@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://AssylAbuhadrous.github.io/Seo_final_project/sitemap.xml
