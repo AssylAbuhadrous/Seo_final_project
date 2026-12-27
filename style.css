@@ -32,3 +32,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .closing{background:#efe4d3;border-radius:28px;padding:48px 28px;text-align:center;margin-top:64px}
 .brand{font-weight:700;color:#593D30;font-size:1.3rem}
 .tagline{color:#71805B;font-size:.95rem}
+body{background:#F7F0E5;color:#593D30}
+header{background:#F7F0E5;border-bottom:1px solid #D8C8B4}
+footer{background:#EFE3D1}
+h2{color:#593D30}
