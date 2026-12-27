@@ -1,9 +1,17 @@
-# ذاكرة وطن
+# ذاكرة وطن | التراث الفلسطيني
 
-موقع تعليمي عن التراث الفلسطيني وعناصر التراث الفلسطيني.
+موقع عربي تعليمي من إعداد أسيل أبو هدروس يوثق التراث الفلسطيني: الأثواب والتطريز، المطبخ والأكلات الشعبية، الدبكة والموسيقى، الحكايات والأمثال، البيوت والمدن القديمة، الأرض والمواسم، والرموز الفلسطينية.
 
 ## الصفحات المهمة
-- الرئيسية: https://AssylAbuhadrous.github.io/Seo_final_project/index.html
-- الرموز: https://AssylAbuhadrous.github.io/Seo_final_project/symbols.html
-- الأسئلة الشائعة: https://AssylAbuhadrous.github.io/Seo_final_project/faq.html
-- التوثيق: https://AssylAbuhadrous.github.io/Seo_final_project/documentation.html
+- https://assylabuhadrous.github.io/Seo_final_project/
+- https://assylabuhadrous.github.io/Seo_final_project/about.html
+- https://assylabuhadrous.github.io/Seo_final_project/heritage.html
+- https://assylabuhadrous.github.io/Seo_final_project/symbols.html
+- https://assylabuhadrous.github.io/Seo_final_project/blog.html
+- https://assylabuhadrous.github.io/Seo_final_project/article-tatreez.html
+- https://assylabuhadrous.github.io/Seo_final_project/article-symbols.html
+- https://assylabuhadrous.github.io/Seo_final_project/article-musakhan.html
+- https://assylabuhadrous.github.io/Seo_final_project/article-dabke.html
+- https://assylabuhadrous.github.io/Seo_final_project/faq.html
+- https://assylabuhadrous.github.io/Seo_final_project/contact.html
+- https://assylabuhadrous.github.io/Seo_final_project/documentation.html

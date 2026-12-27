@@ -1,24 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
 *{box-sizing:border-box}
-body{font-family:'IBM Plex Sans Arabic',Arial,sans-serif;margin:0;line-height:1.95;color:#4a3828;background:#fbf6ee}
+body{font-family:'IBM Plex Sans Arabic',Arial,sans-serif;margin:0;line-height:1.95;color:#593D30;background:#F7F0E5}
 header{background:rgba(251,246,238,.96);border-bottom:1px solid #e8dcc9;padding:18px 24px;position:sticky;top:0;backdrop-filter:blur(8px)}
 nav{display:flex;flex-wrap:wrap;gap:18px;max-width:1040px;margin:auto}
-nav a{color:#6b4f35;text-decoration:none;font-weight:600}
-nav a:hover{color:#a47148}
+nav a{color:#80634F;text-decoration:none;font-weight:600}
+nav a:hover{color:#963F35}
 main{max-width:1040px;margin:auto;padding:48px 24px 72px}
-h1{color:#5c4033;font-size:2.5rem;line-height:1.35;margin:0 0 24px;font-weight:700}
-h2{color:#8a6642;margin-top:40px;font-size:1.45rem}
+h1{color:#593D30;font-size:2.5rem;line-height:1.35;margin:0 0 24px;font-weight:700}
+h2{color:#80634F;margin-top:40px;font-size:1.45rem}
 p,li{font-size:1.06rem}
 a{color:#9a6a43}
 img{max-width:100%;height:auto;border-radius:24px;display:block;margin:28px auto;box-shadow:0 12px 35px rgba(92,64,51,.10)}
 figure{margin:0}
 figcaption{text-align:center;color:#8a7968;font-size:.95rem}
 .card{background:#fffdf8;border:1px solid #eadfcd;border-radius:22px;padding:24px;margin:20px 0}
-footer{background:#efe4d3;color:#5c4033;padding:26px;text-align:center;border-top:1px solid #e2d2ba}
+footer{background:#efe4d3;color:#593D30;padding:26px;text-align:center;border-top:1px solid #e2d2ba}
 input,textarea{width:100%;padding:13px;margin:6px 0 18px;border:1px solid #dccbb2;border-radius:14px;background:#fffdf8;font:inherit}
-button{background:#a47148;color:white;border:0;padding:12px 28px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600}
+button{background:#963F35;color:white;border:0;padding:12px 28px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600}
 .breadcrumb{font-size:.95rem;color:#9a8875;margin-bottom:22px}
 @media(max-width:640px){h1{font-size:1.95rem}nav{gap:12px}main{padding:32px 18px 56px}header{padding:16px}}
-.skip-link{position:absolute;right:-9999px;top:0;background:#5c4033;color:#fff;padding:10px 18px;border-radius:0 0 14px 14px;z-index:10}
+.skip-link{position:absolute;right:-9999px;top:0;background:#593D30;color:#fff;padding:10px 18px;border-radius:0 0 14px 14px;z-index:10}
 .skip-link:focus{right:16px}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #a47148;outline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #963F35;outline-offset:3px}
