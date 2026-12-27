@@ -42,3 +42,5 @@ h2{color:#593D30}
 header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px}
 main{max-width:980px;margin:auto;padding:24px}
 main img{border-radius:22px}
+body.home{background:linear-gradient(rgba(247,240,229,.88),rgba(247,240,229,.92)),url('jaffa.jpg') center/cover fixed}
+body.home header{background:rgba(247,240,229,.92)}
