@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700"><rect width="1200" height="700" fill="#3f6212"/><circle cx="600" cy="320" r="170" fill="#fff8f0" opacity="0.92"/><text x="600" y="345" font-size="64" text-anchor="middle" fill="#3f6212" font-family="Arial">غصن الزيتون</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#eef0e4"/>
+<g fill="none" stroke="#7f8c5c" stroke-width="3" opacity="0.55">
+<path d="M120 560 L240 440 L360 560 L480 440 L600 560 L720 440 L840 560 L960 440 L1080 560"/>
+<path d="M120 600 L240 480 L360 600 L480 480 L600 600 L720 480 L840 600 L960 480 L1080 600"/>
+</g>
+<circle cx="600" cy="285" r="150" fill="#fffdf8" stroke="#7f8c5c" stroke-width="2"/>
+<text x="600" y="285" font-size="54" text-anchor="middle" fill="#5c4033" font-family="Arial">غصن الزيتون</text>
+<text x="600" y="345" font-size="30" text-anchor="middle" fill="#8a7968" font-family="Arial">أرض وجذور</text>
+</svg>

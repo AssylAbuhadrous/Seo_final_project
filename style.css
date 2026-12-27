@@ -1,17 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
 *{box-sizing:border-box}
-body{font-family:Arial,sans-serif;margin:0;line-height:1.9;color:#2b2118;background:#fff8f0}
-header{background:#7a1f2b;color:#fff;padding:18px 24px;position:sticky;top:0}
-nav{display:flex;flex-wrap:wrap;gap:14px;max-width:1000px;margin:auto}
-nav a{color:#fff;text-decoration:none;font-weight:bold}
-nav a:hover{text-decoration:underline}
-main{max-width:1000px;margin:auto;padding:36px 22px 56px}
-h1{color:#7a1f2b;font-size:2.2rem;line-height:1.35}
-h2{color:#14532d;margin-top:34px}
-a{color:#7a1f2b}
-img{max-width:100%;height:auto;border-radius:18px;display:block;margin:24px 0}
-.card{background:white;border:1px solid #ead9c8;border-radius:18px;padding:20px;margin:18px 0}
-footer{background:#2b2118;color:white;padding:22px;text-align:center}
-input,textarea{width:100%;padding:12px;margin:6px 0 16px;border:1px solid #cbb;border-radius:10px}
-button{background:#7a1f2b;color:white;border:0;padding:12px 24px;border-radius:999px;cursor:pointer}
-.breadcrumb{font-size:.95rem;color:#666;margin-bottom:18px}
-@media(max-width:640px){h1{font-size:1.7rem}nav{gap:10px}main{padding:24px 16px 44px}}
+body{font-family:'IBM Plex Sans Arabic',Arial,sans-serif;margin:0;line-height:1.95;color:#4a3828;background:#fbf6ee}
+header{background:rgba(251,246,238,.96);border-bottom:1px solid #e8dcc9;padding:18px 24px;position:sticky;top:0;backdrop-filter:blur(8px)}
+nav{display:flex;flex-wrap:wrap;gap:18px;max-width:1040px;margin:auto}
+nav a{color:#6b4f35;text-decoration:none;font-weight:600}
+nav a:hover{color:#a47148}
+main{max-width:1040px;margin:auto;padding:48px 24px 72px}
+h1{color:#5c4033;font-size:2.5rem;line-height:1.35;margin:0 0 24px;font-weight:700}
+h2{color:#8a6642;margin-top:40px;font-size:1.45rem}
+p,li{font-size:1.06rem}
+a{color:#9a6a43}
+img{max-width:100%;height:auto;border-radius:24px;display:block;margin:28px auto;box-shadow:0 12px 35px rgba(92,64,51,.10)}
+figure{margin:0}
+figcaption{text-align:center;color:#8a7968;font-size:.95rem}
+.card{background:#fffdf8;border:1px solid #eadfcd;border-radius:22px;padding:24px;margin:20px 0}
+footer{background:#efe4d3;color:#5c4033;padding:26px;text-align:center;border-top:1px solid #e2d2ba}
+input,textarea{width:100%;padding:13px;margin:6px 0 18px;border:1px solid #dccbb2;border-radius:14px;background:#fffdf8;font:inherit}
+button{background:#a47148;color:white;border:0;padding:12px 28px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600}
+.breadcrumb{font-size:.95rem;color:#9a8875;margin-bottom:22px}
+@media(max-width:640px){h1{font-size:1.95rem}nav{gap:12px}main{padding:32px 18px 56px}header{padding:16px}}
